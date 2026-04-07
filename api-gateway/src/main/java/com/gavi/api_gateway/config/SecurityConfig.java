@@ -19,6 +19,11 @@ public class SecurityConfig {
             "/product-service/**",
             "/order-service/**",
             "/inventory-service/**",
+            "/api/**",
+            "/actuator/**",
+            "/actuator/health",
+            "/actuator/circuitbreakers",
+            "/actuator/circuitbreaker-events"
     };
 
     @Bean
